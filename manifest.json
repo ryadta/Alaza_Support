@@ -1,0 +1,55 @@
+{
+  "name": "Alaza Support",
+  "short_name": "Alaza",
+  "description": "Sistem Pelaporan Gangguan Klinik Utama Alaza",
+  "id": "/AlazaSupport/",
+  "start_url": "/AlazaSupport/",
+  "scope": "/AlazaSupport/",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone"
+  ],
+  "orientation": "portrait",
+  "background_color": "#f8f9fa",
+  "theme_color": "#0d6efd",
+  "protocol_handlers": [
+    {
+      "protocol": "web+alaza",
+      "url": "/AlazaSupport/?open=%s"
+    }
+  ],
+  "icons": [
+    {
+      "src": "/AlazaSupport/assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/AlazaSupport/assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/AlazaSupport/assets/images/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/AlazaSupport/assets/images/screenshot-wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Dashboard Alaza Support"
+    },
+    {
+      "src": "/AlazaSupport/assets/images/screenshot-mobile.png",
+      "sizes": "540x960",
+      "type": "image/png",
+      "label": "Daftar tiket pada tampilan mobile"
+    }
+  ]
+}
